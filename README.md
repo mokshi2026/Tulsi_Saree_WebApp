@@ -76,7 +76,7 @@ tulsi-saree/
   app.py                    Flask application: models, REST API, serves the storefront
   test_app.py               pytest unit tests
   requirements.txt          packages for running locally
-  requirements-prod.txt     adds PostgreSQL driver, boto3 (S3) and gunicorn
+  requirements-prod.txt     adds PostgreSQL driver and boto3 (S3)
   Dockerfile                container image
   docker-compose.yml        local app + PostgreSQL
   .env.example              configuration variables
@@ -120,3 +120,9 @@ tulsi-saree/
 3. Add the `AWS_DEPLOY_ROLE_ARN` secret to the GitHub repository.
 4. Push to `main` – GitHub Actions runs the tests, builds the image, pushes it to
    ECR and performs a rolling deployment.
+
+## Render deployment
+
+Use `pip install -r requirements-prod.txt` as the build command and
+`gunicorn app:app` as the start command. Gunicorn is also included in
+`requirements.txt`, so the default Render install command can find it.
