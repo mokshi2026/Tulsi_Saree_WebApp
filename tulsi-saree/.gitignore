@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+frontend/uploads/
+.pytest_cache/

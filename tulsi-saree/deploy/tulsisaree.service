@@ -1,0 +1,13 @@
+[Unit]
+Description=Tulsi Saree Gunicorn service
+After=network.target
+
+[Service]
+User=tulsisaree
+WorkingDirectory=/opt/tulsisaree
+EnvironmentFile=/opt/tulsisaree/.env
+ExecStart=/opt/tulsisaree/venv/bin/gunicorn --preload -w 3 -b 127.0.0.1:5000 app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

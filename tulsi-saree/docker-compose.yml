@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: tulsisaree
+      POSTGRES_USER: tulsi
+      POSTGRES_PASSWORD: tulsi_local_pw
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tulsi -d tulsisaree"]
+      interval: 5s
+      retries: 10
+  app:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      DATABASE_URL: postgresql://tulsi:tulsi_local_pw@db:5432/tulsisaree
+      SECRET_KEY: tulsi-saree-compose-secret-key-change-me
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:

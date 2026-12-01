@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 780" width="600" height="780">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f4ee"/><stop offset="1" stop-color="#ece3d6"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#3b2a1a" flood-opacity=".28"/></filter>
+<pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="5" fill="#e6c65c" opacity=".9"/><circle cx="60" cy="60" r="5" fill="#e6c65c" opacity=".9"/></pattern>
+</defs>
+<rect width="600" height="780" fill="url(#bg)"/>
+<ellipse cx="300.0" cy="680" rx="230" ry="18" fill="#3b2a1a" opacity=".08"/>
+<g filter="url(#sh)">
+  <rect x="110" y="120" width="380" height="520" rx="6" fill="#7a1426"/>
+  <rect x="110" y="120" width="380" height="520" rx="6" fill="url(#p)"/>
+  <rect x="110" y="548" width="380" height="92" fill="#c9a227"/><rect x="110" y="553" width="380" height="3" fill="#e6c65c"/><rect x="110" y="632" width="380" height="3" fill="#e6c65c"/><path d="M110 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M140 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M170 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M200 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M230 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M260 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M290 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M320 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M350 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M380 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M410 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M440 630 l12 -68 l12 68z" fill="#e6c65c"/><path d="M470 630 l12 -68 l12 68z" fill="#e6c65c"/>
+  <rect x="456" y="120" width="34" height="428" fill="#c9a227"/><rect x="460" y="120" width="3" height="428" fill="#e6c65c"/><rect x="483" y="120" width="3" height="428" fill="#e6c65c"/>
+  <path d="M110 120 H345.6 L110 369.6 Z" fill="#c9a227"/>
+  <path d="M110 120 H345.6 L110 369.6 Z" fill="url(#p)" opacity=".7"/>
+  <path d="M110 134 L321.6 120" stroke="#e6c65c" stroke-width="3" opacity=".9"/><path d="M110 150 L291.6 120" stroke="#e6c65c" stroke-width="3" opacity=".9"/><path d="M110 166 L261.6 120" stroke="#e6c65c" stroke-width="3" opacity=".9"/><path d="M110 182 L231.60000000000002 120" stroke="#e6c65c" stroke-width="3" opacity=".9"/>
+  <path d="M345.6 120 L110 369.6" stroke="#000" stroke-opacity=".25" stroke-width="2"/>
+  <rect x="110" y="120" width="380" height="520" rx="6" fill="url(#sheen)"/>
+  <path d="M110 484.0 H490" stroke="#000" stroke-opacity=".12" stroke-width="2"/>
+</g>
+</svg>
